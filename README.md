@@ -1,6 +1,6 @@
 # Temperature-Converter
 
-A simple and responsive **Temperature Converter** built using **HTML, CSS, and JavaScript**. It converts temperatures between **Celsius** and **Fahrenheit** with a modern and user-friendly interface.
+A simple and responsive **Temperature Converter** built using **HTML, CSS, and JavaScript**. It converts temperatures between **Celsius** and **Fahrenheit** with a modern and user-friendly interface
 
 ## ✨ Features
 
